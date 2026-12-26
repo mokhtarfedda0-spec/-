@@ -1,0 +1,973 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f172a">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="ذاكرة التاريخ">
+<title>ذاكرة التاريخ والجغرافيا - بكالوريا</title>
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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">
+<style>
+:root{--bg:#0f172a;--card:#1e293b;--card2:#273449;--line:#334155;--text:#f1f5f9;--muted:#94a3b8;--pri:#3b82f6;--gold:#f59e0b}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:Cairo,Tajawal,'Segoe UI',Tahoma,sans-serif;line-height:1.7;padding:max(14px,env(safe-area-inset-top)) max(14px,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom)) max(14px,env(safe-area-inset-left))}
+.wrap{max-width:920px;margin:0 auto}
+.screen{display:none}.screen.active{display:block;animation:fade .25s}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}}
+h1{font-size:1.45rem}h2{font-size:1.05rem;margin-bottom:8px}h3{font-size:1rem;margin:12px 0 4px;color:var(--gold)}
+.muted{color:var(--muted);font-size:.87rem}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-top:12px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.between{justify-content:space-between}
+.grid{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:var(--card2);border:2px solid var(--line);border-radius:10px;padding:8px 14px;min-height:44px;transition:transform .12s,border-color .15s,background .2s}
+button:hover:not(:disabled){border-color:var(--pri)}
+button:active:not(:disabled){transform:scale(.97)}
+button:disabled{cursor:default}
+:focus-visible{outline:3px solid var(--pri);outline-offset:2px}
+.primary{background:var(--pri);border-color:var(--pri);font-weight:700}
+.sel{border-color:var(--pri);background:#1d3a66}
+.big{width:100%;font-size:1.2rem;margin-top:12px;padding:12px}
+.pick{text-align:start;display:flex;flex-direction:column}
+input,select,textarea{background:#0b1222;border:1px solid var(--line);border-radius:8px;padding:8px;max-width:100%}
+input[type=text],textarea{width:100%}
+input[type=checkbox]{width:20px;height:20px}
+label{display:flex;gap:6px;align-items:center}
+label.col{flex-direction:column;align-items:stretch;margin-top:8px}
+.bar{height:8px;background:#0b1222;border-radius:9px;overflow:hidden}
+.bar i{display:block;height:100%;background:#10b981;transition:width .4s}
+.stats{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(115px,1fr))}
+.stat{background:var(--card2);border-radius:12px;padding:8px;text-align:center}.stat b{display:block;font-size:1.3rem}
+.badge{display:inline-block;border:1px solid var(--line);border-radius:20px;padding:0 10px;font-size:.8rem}
+.badge.on{border-color:var(--gold);color:var(--gold)}
+.hud{display:flex;flex-wrap:wrap;gap:6px;justify-content:space-between;align-items:center}
+.chip{background:var(--card2);border-radius:20px;padding:2px 10px;font-weight:700}
+.chip.glow{animation:glow 1s infinite alternate}
+@keyframes glow{to{box-shadow:0 0 16px var(--gold)}}
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 16px;text-align:center;font-size:1.2rem;margin-top:12px}
+.date{color:var(--gold);font-weight:700}
+.options{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.options.three{grid-template-columns:repeat(3,1fr)}
+.opt{display:flex;gap:8px;align-items:center;text-align:start;min-height:58px;overflow-wrap:anywhere}
+.key{flex:none;min-width:24px;text-align:center;border:1px solid var(--line);border-radius:6px;font-size:.8rem;color:var(--muted)}
+.ok{border-color:#10b981!important;background:#064e3b!important}
+.bad{border-color:#ef4444!important;background:#5b1a1a!important}
+.shake{animation:shake .4s}
+@keyframes shake{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}.cols>div{display:flex;flex-direction:column;gap:8px}
+.cols .opt{font-size:.92rem}
+.flipin{animation:flip .45s}
+@keyframes flip{from{transform:rotateY(90deg)}}
+#banner:empty{display:none}
+#banner{margin-top:12px;border-radius:14px;padding:12px 14px;border:2px solid #10b981;background:#0b3b30}
+#banner.wrong{border-color:#ef4444;background:#401c22}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-top:8px}
+summary{cursor:pointer;min-height:32px;font-weight:700}
+.entry{display:flex;gap:8px;justify-content:space-between;align-items:flex-start;border-bottom:1px solid var(--line);padding:6px 0;font-size:.95rem}
+.entry button{min-height:30px;padding:0 8px;font-size:.8rem;flex:none}
+.modal{position:fixed;inset:0;background:rgba(2,6,23,.82);display:none;align-items:center;justify-content:center;padding:12px;z-index:20}
+.modal.show{display:flex}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;width:100%;max-width:620px;max-height:92vh;overflow:auto}
+#fx{position:fixed;inset:0;pointer-events:none;z-index:30}
+[hidden]{display:none!important}
+@media(max-width:600px){.options,.options.three{grid-template-columns:1fr}.cols .key{display:none}.cols .opt{font-size:.83rem;padding:6px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<section id="home" class="screen active">
+  <div class="row between">
+    <div><h1>🏛️ ذاكرة التاريخ والجغرافيا</h1><div class="muted">بكالوريا علوم تجريبية • <span id="offlineState">⏳ تجهيز العمل دون إنترنت</span></div></div>
+    <div class="row"><button data-go="explore">📚 الدروس</button><button data-act="manage">➕ إدارة</button><button class="mute" data-act="mute" aria-label="الصوت"></button></div>
+  </div>
+  <div class="panel"><div class="stats" id="stats"></div><div id="progressBars"></div><div class="row" id="badges" style="margin-top:8px"></div></div>
+  <div class="panel">
+    <h2>1. ماذا تراجع؟</h2>
+    <div class="row" id="subjects"></div>
+    <label class="col">الوحدة أو الدرس <select id="scope"></select></label>
+    <label class="col">نوع التركيز <select id="focus"><option value="mix">مختلط</option><option value="d">التواريخ</option><option value="f">الشخصيات</option><option value="c">المفاهيم والمصطلحات</option></select></label>
+    <label style="margin-top:8px"><input type="checkbox" id="extra"> أضف درس الشعب الأدبية (دعم اختياري)</label>
+  </div>
+  <div class="panel"><h2>2. نمط اللعب</h2><div class="grid" id="modes"></div></div>
+  <div class="panel row between">
+    <label><input type="checkbox" id="timed"> مؤقت وقلوب (ألغه للتدرب الهادئ)</label>
+    <label>عدد العناصر <select id="size"><option value="10">10</option><option value="20">20</option><option value="0">الكل</option></select></label>
+  </div>
+  <button class="primary big" data-act="start">ابدأ ▶</button>
+  <div class="muted" id="homeMsg" style="text-align:center;margin-top:6px"></div>
+</section>
+
+<section id="explore" class="screen">
+  <div class="row between"><h1>📚 الدروس والشخصيات والتواريخ</h1><button data-go="home">🏠 الرئيسية</button></div>
+  <div class="row panel" id="exTabs"></div>
+  <div id="exList"></div>
+</section>
+
+<section id="game" class="screen">
+  <div class="panel hud">
+    <span class="chip" id="hScore"></span><span class="chip" id="hCombo"></span><span class="chip" id="hGain"></span>
+    <span class="chip" id="hLife"></span><span class="chip" id="hTime"></span>
+    <div class="row"><button class="mute" data-act="mute" aria-label="الصوت"></button><button data-act="exit">خروج ✕</button></div>
+  </div>
+  <div class="muted" id="progLabel" style="margin-top:8px"></div><div class="bar"><i id="prog"></i></div>
+  <div id="arena"></div>
+  <div id="banner" role="status" aria-live="polite"></div>
+  <div class="muted" id="hints" style="text-align:center;margin-top:8px"></div>
+</section>
+
+<section id="summary" class="screen">
+  <h1 id="sTitle"></h1>
+  <div class="panel stats" id="sStats"></div>
+  <div class="panel"><h2>نقاط الضعف</h2><div id="sMissed"></div></div>
+  <div class="row panel"><button class="primary" id="drill">🎯 تدريب على الأخطاء فقط</button><button data-go="home">🏠 الرئيسية</button></div>
+</section>
+</div>
+
+<div class="modal" id="manager" role="dialog" aria-modal="true"><div class="box">
+  <div class="row between"><h2 id="mTitle">إضافة عنصر</h2><button data-act="close">✕</button></div>
+  <label class="col">النوع <select id="mKind"><option value="d">تاريخ وحدث</option><option value="f">شخصية</option><option value="c">مصطلح / سؤال وجواب</option></select></label>
+  <label class="col">الدرس <select id="mLesson"></select></label>
+  <label class="col"><span id="l1"></span><input type="text" id="v1"></label>
+  <label class="col"><span id="l2"></span><input type="text" id="v2"></label>
+  <label class="col" id="w3"><span id="l3"></span><input type="text" id="v3"></label>
+  <label class="col" id="w4"><span id="l4"></span><input type="text" id="v4"></label>
+  <div id="mMsg" style="margin:6px 0"></div>
+  <div class="row"><button class="primary" data-act="saveItem">حفظ</button><button data-act="newItem">عنصر جديد</button><button id="restore" data-act="restore">استعادة الأصل</button></div>
+  <details><summary>درس جديد</summary>
+    <label class="col">الوحدة <select id="nUnit"></select></label>
+    <label class="col">عنوان الدرس <input type="text" id="nTitle"></label>
+    <button data-act="addLesson" style="margin-top:8px">إضافة الدرس</button>
+  </details>
+  <details><summary>إضافاتي</summary><div id="mList"></div></details>
+  <details><summary>نسخ احتياطي (JSON)</summary>
+    <p class="muted">التصدير يشمل إضافاتك وتعديلاتك وتقدمك.</p>
+    <div class="row"><button data-act="export">⬇ تصدير ملف</button><label>استيراد ملف <input type="file" id="file" accept=".json,application/json"></label></div>
+    <textarea id="json" rows="4" dir="ltr" aria-label="JSON"></textarea>
+    <button data-act="importText">استيراد النص</button>
+  </details>
+</div></div>
+
+<div class="modal" id="confirm" role="dialog" aria-modal="true"><div class="box" style="max-width:400px">
+  <h2>هل تريد إنهاء الجلسة؟</h2><div class="row"><button class="primary" data-act="quit">نعم</button><button data-act="close">لا (Esc)</button></div>
+</div></div>
+<canvas id="fx"></canvas>
+<script>
+'use strict';
+/* =====================================================================
+   CURRICULUM_DATA - edit freely. One entry per line, fields split by "|".
+   d (dates):    YYYY[-MM[-DD]] | event
+   f (figures):  name | role | what they did | related date (optional)
+   c (concepts): term | definition
+   core:false = lesson listed for literary / management streams (extra support)
+   ===================================================================== */
+const CURRICULUM_DATA = [
+{id:'history', title:'التاريخ', units:[
+ {id:'h1', title:'تطور العالم في ظل الثنائية القطبية (1945-1989)', lessons:[
+  {id:'h1a', title:'بروز الصراع وتشكل العالم', d:`
+1945-02-04|انعقاد مؤتمر يالطا
+1945-06-26|التوقيع على ميثاق الأمم المتحدة بسان فرانسيسكو
+1945-07-17|انعقاد مؤتمر بوتسدام
+1945-10-24|دخول ميثاق الأمم المتحدة حيز التنفيذ
+1946-03-05|خطاب تشرشل حول الستار الحديدي
+1947-03-12|إعلان مبدأ ترومان
+1947-06-05|الإعلان عن مشروع مارشال
+1947-10-05|الإعلان عن تأسيس مكتب الكومنفورم
+1949-01-25|تأسيس منظمة الكوميكون
+1949-04-04|تأسيس حلف شمال الأطلسي
+1955-05-14|تأسيس حلف وارسو`, f:`
+هاري ترومان|رئيس الولايات المتحدة (1945-1953)|أعلن سياسة احتواء الشيوعية ودعم اليونان وتركيا|1947-03-12
+جوزيف ستالين|زعيم الاتحاد السوفياتي حتى 1953|قاد المعسكر الشرقي وشارك في مؤتمري يالطا وبوتسدام|
+ونستون تشرشل|رئيس وزراء بريطانيا|حذر من الستار الحديدي في خطاب فولتن|1946-03-05
+أندري جدانوف|قيادي ومنظر في الحزب الشيوعي السوفياتي|صاغ نظرية انقسام العالم إلى معسكر إمبريالي وآخر ديمقراطي|1947
+جورج مارشال|وزير خارجية الولايات المتحدة|اقترح مشروعا اقتصاديا لإعادة إعمار أوروبا|1947-06-05`, c:`
+الحرب الباردة|صراع إيديولوجي واقتصادي ودعائي بين المعسكرين دون مواجهة عسكرية مباشرة بينهما
+الثنائية القطبية|نظام دولي تتزعمه قوتان عظميان متنافستان
+سياسة الاحتواء|استراتيجية أمريكية لمنع انتشار الشيوعية خارج مناطق نفوذها
+الستار الحديدي|تعبير عن الحاجز الفاصل بين أوروبا الغربية والشرقية الخاضعة للنفوذ السوفياتي
+الأحلاف العسكرية|تكتلات دفاعية تلتزم أعضاؤها بالتضامن المسلح ضد أي اعتداء`},
+  {id:'h1b', title:'الأزمات الدولية بين الشرق والغرب', d:`
+1948-06-24|بداية الحصار السوفياتي على برلين الغربية
+1949-05-12|رفع الحصار عن برلين الغربية
+1950-06-25|اندلاع الحرب الكورية
+1953-07-27|توقيع هدنة الحرب الكورية
+1956-07-26|تأميم قناة السويس
+1956-10-29|بداية العدوان الثلاثي على مصر
+1961-08-13|بداية بناء جدار برلين
+1962-10|أزمة الصواريخ الكوبية`, f:`
+فيدال كاسترو|قائد الثورة الكوبية|تحالف مع السوفيات على مقربة من السواحل الأمريكية|1962-10
+جون كينيدي|رئيس الولايات المتحدة (1961-1963)|فرض حصارا بحريا على كوبا لإزالة الصواريخ السوفياتية|1962-10
+كيم إيل سونغ|زعيم كوريا الشمالية|شن الهجوم على الجنوب فاندلعت حرب في شبه الجزيرة|1950-06-25`, c:`
+سياسة ملء الفراغ|مبدأ أيزنهاور (1957) لتعويض النفوذ البريطاني والفرنسي المتراجع في الشرق الأوسط
+سباق التسلح|تنافس القوتين على تطوير الأسلحة التقليدية والنووية
+توازن الرعب|امتلاك الطرفين قدرة تدمير متبادلة تمنع كلا منهما من الهجوم`},
+  {id:'h1c', title:'مساعي الانفراج الدولي (التعايش السلمي)', d:`
+1953-03-05|وفاة ستالين
+1956-02|المؤتمر العشرون للحزب الشيوعي السوفياتي وتبني التعايش السلمي
+1959-09|زيارة خروتشوف إلى الولايات المتحدة
+1963-06-20|الاتفاق على إقامة الخط الهاتفي الأحمر
+1963-08-05|معاهدة الحظر الجزئي للتجارب النووية
+1968-07-01|التوقيع على معاهدة عدم انتشار الأسلحة النووية
+1972-05-26|التوقيع على اتفاقية سالت الأولى
+1975-08-01|التوقيع على وثيقة مؤتمر هلسنكي
+1979-06-18|التوقيع على اتفاقية سالت الثانية`, f:`
+نيكيتا خروتشوف|زعيم الاتحاد السوفياتي (1953-1964)|تبنى التعايش السلمي وزار الولايات المتحدة|1959-09
+ليونيد بريجنيف|زعيم الاتحاد السوفياتي (1964-1982)|وقع مع نيكسون أول اتفاقية للحد من الأسلحة الاستراتيجية|1972-05-26
+ريتشارد نيكسون|رئيس الولايات المتحدة (1969-1974)|زار الصين وموسكو في سياق الانفراج|1972`, c:`
+التعايش السلمي|قبول وجود النظامين الرأسمالي والاشتراكي وحل الخلافات بالطرق السلمية
+الانفراج الدولي|تراجع التوتر بين المعسكرين واعتماد الحوار
+الخط الأحمر|وسيلة اتصال مباشر بين واشنطن وموسكو لتفادي الحرب بالخطأ`},
+  {id:'h1d', title:'من الثنائية إلى الأحادية القطبية', d:`
+1979-12|التدخل السوفياتي في أفغانستان
+1985-03|وصول غورباتشوف إلى السلطة
+1987-12-08|معاهدة واشنطن لإزالة الصواريخ المتوسطة المدى
+1989-11-09|سقوط جدار برلين
+1989-12-02|افتتاح قمة مالطا
+1991-06-28|حل منظمة الكوميكون
+1991-07-01|التوقيع على حل حلف وارسو
+1991-12-25|استقالة غورباتشوف وتفكك الاتحاد السوفياتي`, f:`
+ميخائيل غورباتشوف|آخر زعيم للاتحاد السوفياتي|أطلق إصلاحات إعادة البناء والشفافية|1985
+رونالد ريغان|رئيس الولايات المتحدة (1981-1989)|أطلق مبادرة الدفاع الاستراتيجي المعروفة بحرب النجوم|1983
+جورج بوش الأب|رئيس الولايات المتحدة (1989-1993)|التقى الزعيم السوفياتي في مالطا ونادى بنظام دولي جديد|1989-12-02`, c:`
+البيريسترويكا|سياسة إعادة البناء الاقتصادي في الاتحاد السوفياتي
+الغلاسنوست|سياسة الشفافية وحرية التعبير في الاتحاد السوفياتي
+الأحادية القطبية|انفراد قوة عظمى واحدة بقيادة العالم
+النظام الدولي الجديد|ترتيب عالمي دعت إليه واشنطن بعد الحرب الباردة`}
+ ]},
+ {id:'h2', title:'الجزائر ما بين 1945 و1989', lessons:[
+  {id:'h2a', title:'من تبلور الوعي الوطني إلى الثورة', core:false, d:`
+1931-05-05|تأسيس جمعية العلماء المسلمين الجزائريين
+1937-03-11|تأسيس حزب الشعب الجزائري
+1943-02-10|إصدار بيان الشعب الجزائري
+1945-05-08|مجازر سطيف وقالمة وخراطة
+1947-02-15|تقرير إنشاء المنظمة الخاصة
+1947-09-20|صدور القانون الخاص بالجزائر
+1950-03|اكتشاف السلطات الاستعمارية للمنظمة الخاصة
+1954-03-23|تأسيس اللجنة الثورية للوحدة والعمل
+1954-06|اجتماع مجموعة الـ22`, f:`
+مصالي الحاج|زعيم التيار الاستقلالي|قاد نجم شمال إفريقيا ثم حزب الشعب وحركة الانتصار|1937-03-11
+فرحات عباس|زعيم التيار الإصلاحي وأول رئيس للحكومة المؤقتة|حرر بيان الشعب الجزائري|1943-02-10
+عبد الحميد بن باديس|رائد الحركة الإصلاحية|ترأس جمعية العلماء ودافع عن مقومات الهوية|1931-05-05
+البشير الإبراهيمي|عالم ومصلح|خلف ابن باديس على رأس جمعية العلماء|1940
+محمد بلوزداد|مناضل في حزب الشعب|كان أول مسؤول عن المنظمة الخاصة|1947`, c:`
+المنظمة الخاصة|جناح شبه عسكري سري لحركة الانتصار للحريات الديمقراطية مهمته التحضير للكفاح المسلح
+أزمة حركة الانتصار|الانقسام بين المصاليين والمركزيين الذي عجل بالعمل المسلح
+الإدماج|سياسة تهدف إلى إلحاق الجزائريين بفرنسا وطمس هويتهم`},
+  {id:'h2b', title:'العمل المسلح ورد فعل الاستعمار', d:`
+1954-11-01|اندلاع الثورة التحريرية
+1955-04-03|صدور قانون حالة الطوارئ
+1955-08-20|هجومات الشمال القسنطيني
+1956-05-19|إضراب الطلبة الجزائريين
+1956-08-20|انعقاد مؤتمر الصومام
+1956-10-22|اختطاف طائرة قادة الثورة
+1957-01-28|بداية إضراب الثمانية أيام
+1958-02-08|قصف ساقية سيدي يوسف
+1958-09-19|تأسيس الحكومة المؤقتة للجمهورية الجزائرية
+1958-10-03|إعلان مشروع قسنطينة
+1958-10-23|عرض ديغول ما سماه سلم الشجعان
+1959-09-16|خطاب ديغول حول تقرير المصير
+1960-12-11|مظاهرات 11 ديسمبر الشعبية
+1961-10-17|مظاهرات المهاجرين الجزائريين بباريس
+1962-03-18|التوقيع على اتفاقيات إيفيان
+1962-03-19|دخول وقف إطلاق النار حيز التنفيذ
+1962-07-01|استفتاء تقرير المصير
+1962-07-05|استرجاع السيادة الوطنية`, f:`
+العربي بن مهيدي|عضو مجموعة الستة وقائد المنطقة الخامسة|استشهد تحت التعذيب خلال معركة الجزائر|1957
+محمد بوضياف|عضو مجموعة الستة ومنسقها|كان ضمن قادة الطائرة المختطفة|1956-10-22
+كريم بلقاسم|عضو مجموعة الستة وقائد المنطقة الثالثة|ترأس الوفد المفاوض ووقع اتفاقيات إيفيان|1962-03-18
+زيغود يوسف|قائد المنطقة الثانية|خطط وقاد هجومات فك الحصار عن الأوراس|1955-08-20
+عبان رمضان|قيادي سياسي بارز في الثورة|كان مهندس مؤتمر تنظيم الثورة بوادي الصومام|1956-08-20
+مصطفى بن بولعيد|عضو مجموعة الستة وقائد الأوراس|قاد المنطقة الأولى عند اندلاع الثورة|1954-11-01
+ديدوش مراد|عضو مجموعة الستة وأول قائد للمنطقة الثانية|استشهد مبكرا في الأشهر الأولى للثورة|1955
+شارل ديغول|رئيس الجمهورية الفرنسية الخامسة|عاد إلى الحكم وطرح مبدأ تقرير المصير|1959-09-16
+جاك سوستيل|الحاكم العام للجزائر (1955-1956)|مزج بين القمع ومشاريع إصلاحية لعزل الثورة|1955
+بن يوسف بن خدة|رئيس الحكومة المؤقتة الثالثة|قاد الحكومة خلال المرحلة الأخيرة من المفاوضات|1961`, c:`
+تدويل القضية الجزائرية|طرح مسألة استقلال الجزائر في المحافل الدولية وعلى رأسها الأمم المتحدة
+مخطط شال|عمليات عسكرية فرنسية كبرى للقضاء على جيش التحرير في الولايات
+خط موريس|حاجز مكهرب وملغم على الحدود لعزل الثورة عن الخارج
+المحتشدات|تجميع قسري للسكان لقطع دعمهم عن المجاهدين
+سياسة الأرض المحروقة|تدمير القرى والمزارع والغابات لحرمان الثوار من السند
+سلم الشجعان|دعوة إلى الاستسلام دون مفاوضات سياسية رفضتها الثورة`},
+  {id:'h2c', title:'استعادة السيادة وبناء الدولة', d:`
+1962-09-25|إعلان قيام الجمهورية الجزائرية الديمقراطية الشعبية
+1962-10-08|انضمام الجزائر إلى الأمم المتحدة
+1963-09-08|الاستفتاء على أول دستور للجزائر المستقلة
+1965-06-19|التصحيح الثوري
+1971-02-24|تأميم المحروقات
+1971-11-08|صدور قانون الثورة الزراعية
+1974-04-10|خطاب بومدين أمام الأمم المتحدة حول نظام اقتصادي جديد
+1976-06-27|الاستفتاء على الميثاق الوطني
+1976-11-19|الاستفتاء على دستور 1976
+1988-10-05|أحداث أكتوبر
+1989-02-23|الاستفتاء على دستور التعددية`, f:`
+أحمد بن بلة|أول رئيس للجزائر المستقلة|تولى الرئاسة من 1963 إلى 1965|1963
+هواري بومدين|رئيس الدولة (1965-1978)|أعلن تأميم المحروقات|1971-02-24
+الشاذلي بن جديد|رئيس الجمهورية (1979-1992)|فتح عهد التعددية الحزبية|1989-02-23`, c:`
+التأميم|نقل ملكية الثروات أو المؤسسات من الأجانب أو الخواص إلى الدولة
+الثورة الزراعية|برنامج لإعادة توزيع الأراضي وفق مبدأ الأرض لمن يخدمها
+التعددية الحزبية|السماح بتأسيس عدة أحزاب تتنافس على السلطة`}
+ ]},
+ {id:'h3', title:'تطور العالم الثالث ما بين 1945 و1989', lessons:[
+  {id:'h3a', title:'تصفية الاستعمار وحركة عدم الانحياز', d:`
+1947-08-15|استقلال الهند
+1949-10-01|إعلان جمهورية الصين الشعبية
+1954-05-07|انتصار الفيتناميين في معركة ديان بيان فو
+1954-07-21|اتفاقيات جنيف حول الهند الصينية
+1955-04-18|افتتاح مؤتمر باندونغ
+1956-03-02|استقلال المغرب
+1956-03-20|استقلال تونس
+1957-03-06|استقلال غانا
+1960-12-14|اللائحة الأممية 1514 لمنح الاستقلال للشعوب المستعمرة
+1961-09-01|المؤتمر التأسيسي لعدم الانحياز ببلغراد
+1973-09-05|قمة عدم الانحياز بالجزائر`, f:`
+جوزيب بروز تيتو|رئيس يوغوسلافيا|استضاف القمة التأسيسية لعدم الانحياز|1961-09-01
+جواهر لال نهرو|أول رئيس وزراء للهند|من رواد الحياد الإيجابي ومبادئ التعايش الخمسة|1955-04-18
+جمال عبد الناصر|رئيس مصر|أمم قناة السويس وكان من أقطاب عدم الانحياز|1956-07-26
+أحمد سوكارنو|رئيس إندونيسيا|استضاف المؤتمر الأفرو آسيوي الأول|1955-04-18
+هو شي منه|زعيم فيتنام|قاد الكفاح ضد الاستعمار الفرنسي ثم التدخل الأمريكي|1954
+كوامي نكروما|زعيم غانا|من دعاة الوحدة الإفريقية|1957-03-06
+باتريس لومومبا|أول رئيس وزراء للكونغو المستقلة|قاد بلاده للاستقلال عن بلجيكا واغتيل بعدها|1960`, c:`
+تصفية الاستعمار|عملية تحرر الشعوب المستعمرة واستعادة سيادتها
+العالم الثالث|مجموعة الدول حديثة الاستقلال أو النامية في آسيا وإفريقيا وأمريكا اللاتينية
+عدم الانحياز|رفض الانضمام إلى أحلاف أي من المعسكرين
+الحياد الإيجابي|عدم التبعية لأي كتلة مع المشاركة الفعالة في قضايا السلم
+الاستعمار الجديد|هيمنة اقتصادية وسياسية غير مباشرة على دول مستقلة شكليا`},
+  {id:'h3b', title:'القضية الفلسطينية', d:`
+1917-11-02|صدور وعد بلفور
+1947-11-29|قرار تقسيم فلسطين رقم 181
+1948-05-14|إعلان قيام الكيان الصهيوني
+1964-05-28|تأسيس منظمة التحرير الفلسطينية
+1967-06-05|عدوان جوان على الدول العربية
+1967-11-22|صدور قرار مجلس الأمن 242
+1973-10-06|اندلاع حرب أكتوبر
+1978-09-17|التوقيع على اتفاقيات كامب ديفيد
+1987-12-08|اندلاع الانتفاضة الأولى
+1988-11-15|إعلان قيام دولة فلسطين من الجزائر
+1993-09-13|التوقيع على اتفاقيات أوسلو`, f:`
+ياسر عرفات|رئيس منظمة التحرير الفلسطينية|أعلن قيام الدولة الفلسطينية من الجزائر|1988-11-15
+آرثر بلفور|وزير خارجية بريطانيا|وعد الحركة الصهيونية بوطن قومي في فلسطين|1917-11-02
+أنور السادات|رئيس مصر (1970-1981)|وقع اتفاقيات كامب ديفيد|1978-09-17`, c:`
+النكبة|تهجير الفلسطينيين من أرضهم سنة 1948
+الانتفاضة|ثورة شعبية فلسطينية ضد الاحتلال سلاحها الحجارة
+الاستيطان|إقامة المحتل مستعمرات على الأرض المغتصبة`}
+ ]}
+]},
+{id:'geo', title:'الجغرافيا', units:[
+ {id:'g1', title:'واقع الاقتصاد العالمي', lessons:[
+  {id:'g1a', title:'التقدم والتخلف', d:`
+1952|ظهور مصطلح العالم الثالث
+1980|صدور تقرير براندت حول العلاقة شمال جنوب
+1990|صدور أول تقرير أممي للتنمية البشرية`, f:`
+ألفريد سوفي|عالم ديموغرافيا فرنسي|أول من استعمل تعبير العالم الثالث|1952
+محبوب الحق|اقتصادي باكستاني|وضع أسس دليل التنمية البشرية|1990
+ويلي برانت|مستشار ألماني سابق|ترأس لجنة دولية رسمت الخط الفاصل بين الشمال والجنوب|1980`, c:`
+التقدم|وضعية دول تتميز باقتصاد قوي ومتنوع ومستوى معيشة مرتفع
+التخلف|عجز الدولة عن تلبية حاجات سكانها رغم توفر الموارد أحيانا
+دليل التنمية البشرية|مقياس يجمع بين الصحة والتعليم والدخل
+الناتج الداخلي الخام|قيمة ما ينتج من سلع وخدمات داخل الدولة خلال سنة
+الانفجار الديموغرافي|تزايد سكاني سريع يفوق النمو الاقتصادي
+التبعية الاقتصادية|اعتماد دولة على الخارج في الغذاء والتكنولوجيا والتمويل
+هجرة الأدمغة|انتقال الكفاءات العلمية إلى الدول المتقدمة`},
+  {id:'g1b', title:'المبادلات والتنقلات في العالم', d:`
+1869-11-17|افتتاح قناة السويس للملاحة
+1914-08-15|افتتاح قناة بنما
+1944-07|مؤتمر بريتن وودز
+1947-10-30|التوقيع على اتفاقية الغات
+1960-09-14|تأسيس منظمة أوبك
+1973-10|الصدمة النفطية الأولى
+1995-01-01|بداية عمل المنظمة العالمية للتجارة`, f:`
+جون ماينارد كينز|اقتصادي بريطاني|من أبرز مهندسي النظام النقدي لما بعد الحرب العالمية الثانية|1944-07`, c:`
+العولمة|اندماج الاقتصادات والأسواق وتزايد الترابط بين دول العالم
+الشركات متعددة الجنسيات|مؤسسات مقرها في دولة ولها فروع ونشاط في دول عديدة
+الميزان التجاري|الفرق بين قيمة الصادرات وقيمة الواردات
+المواد الأولية|موارد طبيعية خام تدخل في الصناعة
+البورصة|سوق منظمة لتداول الأسهم والسندات والسلع
+مضيق هرمز|ممر بحري استراتيجي لصادرات نفط الخليج العربي
+مضيق ملقا|ممر رئيسي بين المحيط الهندي وبحر الصين الجنوبي
+الثورة المعلوماتية|تطور تقنيات الاتصال الذي سرع تنقل الأموال والمعلومات`}
+ ]},
+ {id:'g2', title:'القوى الاقتصادية الكبرى في العالم', lessons:[
+  {id:'g2a', title:'مصادر قوة الاقتصاد الأمريكي', d:`
+1933|إطلاق سياسة الصفقة الجديدة
+1994-01-01|دخول اتفاقية ألينا حيز التنفيذ
+2020-07-01|حلول اتفاقية جديدة محل ألينا`, f:`
+فرانكلين روزفلت|رئيس الولايات المتحدة (1933-1945)|واجه الأزمة الاقتصادية الكبرى بتدخل الدولة|1933
+هنري فورد|صناعي أمريكي|عمم العمل المتسلسل في صناعة السيارات|1913`, c:`
+وول ستريت|حي المال بنيويورك حيث أكبر بورصة في العالم
+وادي السيليكون|قطب التكنولوجيا المتقدمة في كاليفورنيا
+الأكروبزنس|زراعة مرتبطة بالصناعة والتسويق ورؤوس الأموال الضخمة
+ألينا|منطقة تبادل حر ضمت الولايات المتحدة وكندا والمكسيك
+الشمال الشرقي الأمريكي|الإقليم الصناعي والمالي التقليدي للولايات المتحدة`},
+  {id:'g2b', title:'الاتحاد الأوروبي', d:`
+1950-05-09|تصريح شومان
+1951-04-18|تأسيس المجموعة الأوروبية للفحم والصلب
+1957-03-25|التوقيع على معاهدة روما
+1968-07-01|استكمال الاتحاد الجمركي
+1973-01-01|أول توسع للمجموعة الأوروبية
+1985-06-14|التوقيع على اتفاقية شنغن
+1992-02-07|التوقيع على معاهدة ماستريخت
+1999-01-01|إطلاق عملة اليورو
+2002-01-01|تداول أوراق وقطع اليورو
+2004-05-01|انضمام عشر دول جديدة دفعة واحدة
+2020-01-31|خروج بريطانيا من الاتحاد`, f:`
+روبير شومان|وزير خارجية فرنسا|اقترح وضع إنتاج الفحم والفولاذ تحت سلطة مشتركة|1950-05-09
+جان موني|خبير اقتصادي فرنسي|أعد مشروع أول مجموعة أوروبية وترأس سلطتها العليا|1951
+كونراد أديناور|مستشار ألمانيا الغربية|قاد بلاده للانضمام إلى البناء الأوروبي|1951
+جاك ديلور|رئيس المفوضية الأوروبية (1985-1995)|دفع نحو السوق الموحدة والعملة المشتركة|1992-02-07`, c:`
+التكتل الاقتصادي|تجمع دول لتنسيق سياساتها وتوسيع أسواقها
+السوق الأوروبية المشتركة|فضاء لتنقل السلع والأشخاص والخدمات ورؤوس الأموال
+السياسة الزراعية المشتركة|برنامج أوروبي لدعم الفلاحين وتحقيق الاكتفاء الغذائي
+منطقة اليورو|مجموعة دول الاتحاد التي تعتمد العملة الموحدة
+محور الراين|أهم محور صناعي وتجاري في غرب أوروبا`},
+  {id:'g2c', title:'شرق وجنوب شرق آسيا', d:`
+1967-08-08|تأسيس رابطة آسيان
+1978-12|بداية الإصلاح والانفتاح في الصين
+2001-12-11|انضمام الصين إلى المنظمة العالمية للتجارة`, f:`
+دنغ شياو بينغ|زعيم الصين بعد ماو|أطلق سياسة الإصلاح والانفتاح|1978-12
+لي كوان يو|رئيس وزراء سنغافورة|حول دولته المدينة إلى قطب تجاري ومالي|1965
+مهاتير محمد|رئيس وزراء ماليزيا|قاد النهضة الصناعية الماليزية|1981`, c:`
+التنينات الأربعة|كوريا الجنوبية وتايوان وهونغ كونغ وسنغافورة
+النمور الآسيوية|اقتصادات صاعدة مثل ماليزيا وتايلاند وإندونيسيا
+المناطق الاقتصادية الخاصة|مجالات ساحلية صينية مفتوحة للاستثمار الأجنبي بامتيازات
+الميغالوبوليس الياباني|سلسلة مدن ضخمة متصلة على الساحل الجنوبي الشرقي للأرخبيل`}
+ ]},
+ {id:'g3', title:'الاقتصاد والتنمية في دول الجنوب', lessons:[
+  {id:'g3a', title:'الاقتصاد الجزائري في العالم', d:`
+1963-12-31|تأسيس شركة سوناطراك
+1971-02-24|تأميم المحروقات في الجزائر
+2002-04-22|التوقيع على اتفاق الشراكة مع الاتحاد الأوروبي
+2005-09-01|دخول اتفاق الشراكة الأوروبية حيز التنفيذ`, f:`
+هواري بومدين|رئيس الجزائر (1965-1978)|قاد سياسة استرجاع الثروات الطبيعية|1971-02-24`, c:`
+الاقتصاد الريعي|اقتصاد يعتمد أساسا على عائدات ثروة طبيعية واحدة
+التنويع الاقتصادي|تعدد مصادر الدخل والصادرات
+الأمن الغذائي|قدرة الدولة على توفير الغذاء الكافي لسكانها باستمرار`},
+  {id:'g3b', title:'السكان والتنمية في الهند', d:`
+1947-08-15|استقلال الهند عن بريطانيا`, f:`
+سواميناثان|عالم زراعي هندي|يعد أب الثورة الخضراء في بلاده|1960`, c:`
+الثورة الخضراء|رفع الإنتاج الزراعي ببذور محسنة وأسمدة وري
+الثورة البيضاء|برنامج هندي للرفع الكبير من إنتاج الحليب
+نظام الطبقات|تقسيم اجتماعي وراثي يعيق الحراك في المجتمع الهندي
+بنغالور|المدينة الهندية الرائدة في البرمجيات والمعلوماتية`},
+  {id:'g3c', title:'التنمية في البرازيل', d:`
+1960-04-21|تدشين برازيليا عاصمة جديدة
+1991-03-26|تأسيس السوق المشتركة الجنوبية ميركوسور`, f:`
+جوسيلينو كوبيتشيك|رئيس البرازيل (1956-1961)|بنى عاصمة جديدة في الداخل|1960-04-21
+لولا دا سيلفا|رئيس البرازيل|اشتهر ببرامج اجتماعية لمحاربة الفقر|2003`, c:`
+المثلث الصناعي البرازيلي|ساو باولو وريو دي جانيرو وبيلو أوريزونتي
+مضلع العطش|منطقة جافة فقيرة في شمال شرق البرازيل
+الأحياء القصديرية|مساكن فقيرة عشوائية حول المدن الكبرى تعرف بالفافيلا
+الأمازون|أكبر غابة استوائية ومجال للتوسع على حساب البيئة`}
+ ]}
+]}
+];
+
+/* ---------- Constants and storage ---------- */
+const KEY = 'bacHistGeo.v1';
+const MONTHS = ['جانفي','فيفري','مارس','أفريل','ماي','جوان','جويلية','أوت','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
+const KINDS = {d:'التواريخ', f:'الشخصيات', c:'المفاهيم'};
+const INTERVALS = [0,0,1,3,7,14];           // days, indexed by Leitner box 1..5
+const MASTERED = 4;
+const MODES = {
+  blitz:['⏱ تحدي التواريخ','اختيار ومطابقة وترتيب زمني'],
+  who:['🕵️ ميدان الشخصيات','من أنا؟ وربط الشخصيات بتواريخها'],
+  flash:['🃏 البطاقات النشطة','استرجع ثم قيم نفسك'],
+  boss:['🐉 تحدي إتقان الدرس','اختيار، صح أو خطأ، ومطابقة']
+};
+const BADGES = {
+  first:['🎒 أول جلسة', s=>s.sessions>=1], combo:['🔥 سلسلة 10', s=>s.bestCombo>=10],
+  m25:['🥉 25 عنصرا متقنا', s=>s.mastered>=25], m100:['🥇 100 عنصر متقن', s=>s.mastered>=100],
+  week:['📅 7 أيام متتالية', s=>s.days>=7], boss:['🐉 قاهر الزعيم', s=>s.bossWins>=1], clean:['💎 جلسة بلا خطأ', s=>s.clean>=1]
+};
+const fresh = () => ({cards:{}, custom:[], edits:{}, lessons:[], badges:[], xp:0, sessions:0, bestCombo:0, bossWins:0, clean:0,
+  streak:{count:0,last:''}, offline:false, set:{subject:'all',scope:'all',focus:'mix',mode:'blitz',timed:true,size:'10',mute:false,extra:false}});
+function merge(data){const d=fresh();return Object.assign(d,data,{set:Object.assign(d.set,data&&data.set),streak:Object.assign(d.streak,data&&data.streak)});}
+let DB;
+try{DB=merge(JSON.parse(localStorage.getItem(KEY))||{});}catch(e){DB=fresh();}
+let storageOk=true;
+function save(){try{localStorage.setItem(KEY,JSON.stringify(DB));storageOk=true;}catch(e){storageOk=false;}}
+
+/* ---------- Helpers ---------- */
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const hash=s=>{let h=5381;for(const ch of s)h=((h<<5)+h+ch.codePointAt(0))|0;return 'i'+(h>>>0).toString(36);};
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]];}return a;};
+const DATE_RE=/^\d{4}(-(0[1-9]|1[0-2])(-(0[1-9]|[12]\d|3[01]))?)?$/;
+function fdate(v){if(!DATE_RE.test(v))return v;const [y,m,d]=v.split('-');return m?(d?(+d)+' ':'')+MONTHS[m-1]+' '+y:y;}
+const dayKey=(o=0)=>{const d=new Date();d.setDate(d.getDate()+o);return d.toDateString();};
+const dayStreak=()=>[dayKey(),dayKey(-1)].includes(DB.streak.last)?DB.streak.count:0;
+
+/* ---------- Curriculum model ---------- */
+let LESSONS=[], ITEMS=[];
+function buildModel(){
+  LESSONS=[];ITEMS=[];
+  CURRICULUM_DATA.forEach(s=>s.units.forEach(u=>{
+    u.lessons.concat(DB.lessons.filter(l=>l.unit===u.id)).forEach(l=>{
+      LESSONS.push({id:l.id,title:l.title,core:l.core!==false,unit:u.id,unitTitle:u.title,subject:s.id});
+      ['d','f','c'].forEach(k=>String(l[k]||'').split('\n').filter(x=>x.trim()).forEach(line=>{
+        const v=line.split('|').map(x=>x.trim());
+        const id=hash(l.id+k+v[0]+v[1]);
+        ITEMS.push({id,k,lesson:l.id,v:DB.edits[id]||v,edited:!!DB.edits[id]});
+      }));
+    });
+  }));
+  DB.custom.forEach(c=>ITEMS.push({id:c.id,k:c.k,lesson:c.lesson,v:c.v,custom:true}));
+  const map=new Map(LESSONS.map(l=>[l.id,l]));
+  ITEMS=ITEMS.filter(i=>map.has(i.lesson));
+  ITEMS.forEach(i=>{const l=map.get(i.lesson);i.unit=l.unit;i.subject=l.subject;i.core=l.core;i.lessonTitle=l.title;});
+}
+const inScope=i=>{
+  const {subject,scope,extra}=DB.set;
+  if(scope!=='all')return i.lesson===scope||i.unit===scope;
+  return (subject==='all'||i.subject===subject)&&(extra||i.core);
+};
+const prompt_=i=>i.k==='d'?i.v[1]:i.k==='f'?i.v[0]:i.v[0];
+const answer_=i=>i.k==='d'?fdate(i.v[0]):i.k==='f'?i.v[1]+' — '+i.v[2]:i.v[1];
+const boxOf=i=>(DB.cards[i.id]||{}).box||0;
+const masteredCount=list=>list.filter(i=>boxOf(i)>=MASTERED).length;
+function pct(list){return list.length?Math.round(list.reduce((t,i)=>t+Math.min(Math.max(boxOf(i)-1,0),MASTERED-1),0)/(list.length*(MASTERED-1))*100):0;}
+const bar=(label,list)=>'<div class="muted">'+label+' — '+pct(list)+'%</div><div class="bar"><i style="width:'+pct(list)+'%"></i></div>';
+
+/* ---------- Sound and confetti ---------- */
+let ac;
+function tone(f,d,type='sine',at=0){
+  if(DB.set.mute)return;
+  try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')ac.resume();
+    const t=ac.currentTime+at,o=ac.createOscillator(),g=ac.createGain();o.type=type;o.frequency.value=f;
+    g.gain.setValueAtTime(.12,t);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g);g.connect(ac.destination);o.start(t);o.stop(t+d);}catch(e){/* optional */}
+}
+const sGood=()=>{tone(660,.12);tone(880,.18,'sine',.08);}, sBad=()=>tone(140,.3,'sawtooth'), sWin=()=>[523,659,784,1047].forEach((f,i)=>tone(f,.22,'triangle',i*.11));
+function confetti(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  const c=$('#fx'),x=c.getContext('2d');c.width=innerWidth;c.height=innerHeight;let n=0;
+  const p=Array.from({length:130},(_,i)=>({x:c.width/2,y:c.height/3,vx:(Math.random()-.5)*14,vy:-Math.random()*12,c:['#3b82f6','#10b981','#f59e0b','#ef4444'][i%4]}));
+  (function step(){x.clearRect(0,0,c.width,c.height);p.forEach(o=>{o.vy+=.3;o.x+=o.vx;o.y+=o.vy;x.fillStyle=o.c;x.fillRect(o.x,o.y,7,5);});
+    if(++n<120)requestAnimationFrame(step);else x.clearRect(0,0,c.width,c.height);})();
+}
+
+/* ---------- Views ---------- */
+let view='home', G=null, exSubject='history';
+function go(id){view=id;$$('.screen').forEach(s=>s.classList.toggle('active',s.id===id));scrollTo(0,0);if(id==='home')renderHome();if(id==='explore')renderExplore();}
+const modalOpen=()=>!!$('.modal.show');
+const closeModals=()=>$$('.modal').forEach(m=>m.classList.remove('show'));
+const paintMute=()=>$$('.mute').forEach(b=>b.textContent=DB.set.mute?'🔇':'🔊');
+const opts=(list,sel)=>list.map(([v,t])=>'<option value="'+esc(v)+'"'+(v===sel?' selected':'')+'>'+esc(t)+'</option>').join('');
+
+function renderHome(){
+  const s=DB.set, level=Math.floor(Math.sqrt(DB.xp/600))+1;
+  $('#stats').innerHTML=[['المستوى',level],['النقاط',DB.xp],['متقنة',masteredCount(ITEMS)+' / '+ITEMS.length],['🔥 أيام',dayStreak()],['أطول سلسلة',DB.bestCombo]]
+    .map(([k,v])=>'<div class="stat"><span class="muted">'+k+'</span><b dir="ltr">'+v+'</b></div>').join('');
+  $('#progressBars').innerHTML=CURRICULUM_DATA.map(c=>bar('إتقان '+c.title,ITEMS.filter(i=>i.subject===c.id&&(s.extra||i.core)))).join('');
+  $('#badges').innerHTML=Object.entries(BADGES).map(([k,[n]])=>'<span class="badge'+(DB.badges.includes(k)?' on':'')+'">'+n+'</span>').join('');
+  $('#subjects').innerHTML=[['history','التاريخ'],['geo','الجغرافيا'],['all','الكل']].map(([k,t])=>'<button data-subject="'+k+'" class="'+(s.subject===k?'sel':'')+'">'+t+'</button>').join('');
+  const scopes=[['all','كل الدروس']];
+  CURRICULUM_DATA.filter(c=>s.subject==='all'||c.id===s.subject).forEach(c=>c.units.forEach(u=>{
+    scopes.push([u.id,'الوحدة: '+u.title]);
+    LESSONS.filter(l=>l.unit===u.id).forEach(l=>scopes.push([l.id,'— '+l.title+(l.core?'':' (دعم)')]));
+  }));
+  if(!scopes.some(x=>x[0]===s.scope))s.scope='all';
+  $('#scope').innerHTML=opts(scopes,s.scope);
+  $('#focus').value=s.focus;$('#size').value=s.size;$('#timed').checked=s.timed;$('#extra').checked=s.extra;
+  $('#modes').innerHTML=Object.entries(MODES).map(([k,[n,d]])=>'<button class="pick '+(s.mode===k?'sel':'')+'" data-mode="'+k+'"><b>'+n+'</b><span class="muted">'+d+'</span></button>').join('');
+  $('#homeMsg').textContent=storageOk?'':'تعذر الحفظ في هذا المتصفح';
+  paintMute();
+}
+
+function renderExplore(){
+  const open=new Set($$('#exList details[open]').map(d=>d.dataset.id));
+  $('#exTabs').innerHTML=CURRICULUM_DATA.map(c=>'<button data-tab="'+c.id+'" class="'+(exSubject===c.id?'sel':'')+'">'+c.title+'</button>').join('');
+  $('#exList').innerHTML=CURRICULUM_DATA.find(c=>c.id===exSubject).units.map(u=>'<h3>'+esc(u.title)+'</h3>'+LESSONS.filter(l=>l.unit===u.id).map(l=>{
+    const all=ITEMS.filter(i=>i.lesson===l.id);
+    const part=k=>{
+      let list=all.filter(i=>i.k===k);
+      if(k==='d')list=list.slice().sort((a,b)=>a.v[0].localeCompare(b.v[0]));
+      return list.length?'<h3>'+KINDS[k]+'</h3>'+list.map(i=>{
+        const b=boxOf(i), head=k==='d'?'<span class="date">'+esc(fdate(i.v[0]))+'</span> : '+esc(i.v[1]):'<b>'+esc(i.v[0])+'</b> : '+esc(k==='f'?i.v[1]+' — '+i.v[2]:i.v[1]);
+        return '<div class="entry"><span>'+head+'</span><span class="row"><span class="badge'+(b>=MASTERED?' on':'')+'">'+(b?'صندوق '+b:'جديد')+'</span><button data-edit="'+i.id+'" aria-label="تعديل">✏️</button></span></div>';
+      }).join(''):'';
+    };
+    return '<details data-id="'+l.id+'"'+(open.has(l.id)?' open':'')+'><summary>'+esc(l.title)+(l.core?'':' (دعم)')+' <span class="badge">'+pct(all)+'%</span></summary>'+
+      '<button class="primary" data-play="'+l.id+'">▶ العب هذا الدرس</button>'+part('d')+part('f')+part('c')+'</details>';
+  }).join('')).join('');
+}
+
+/* ---------- Session engine ---------- */
+function startFromHome(){
+  const s=DB.set;
+  let list=ITEMS.filter(inScope);
+  if(s.mode==='blitz')list=list.filter(i=>i.k==='d');
+  else if(s.mode==='who')list=list.filter(i=>i.k==='f');
+  else if(s.focus!=='mix')list=list.filter(i=>i.k===s.focus);
+  if(!list.length){$('#homeMsg').textContent='لا توجد عناصر من هذا النوع في اختيارك.';return;}
+  // due items first, then new ones, then the rest
+  const rank=i=>{const c=DB.cards[i.id];return !c?1:c.due<=Date.now()?0:2;};
+  list=shuffle(list).sort((a,b)=>rank(a)-rank(b));
+  if(+s.size)list=list.slice(0,+s.size);
+  start(shuffle(list),s.mode);
+}
+/* Dates can be ordered only if neither one is a less precise form of the other */
+const comparable=(a,b)=>!a.startsWith(b)&&!b.startsWith(a);
+function plan(items,mode){
+  if(mode==='flash')return items.map(i=>({type:'card',items:[i]}));
+  const tasks=[];let pool=items.slice(), turn=0;
+  const takeGroup=(filter,key)=>{
+    const g=[];
+    pool.filter(filter).forEach(i=>{if(g.length<4&&g.every(x=>key(x,i)))g.push(i);});
+    if(g.length<3)return null;
+    pool=pool.filter(i=>!g.includes(i));return g;
+  };
+  const uniq=(a,b)=>answer_(a)!==answer_(b)&&prompt_(a)!==prompt_(b);
+  while(pool.length){
+    turn++;
+    let g=null;
+    if(mode==='blitz'&&turn%3===2){g=takeGroup(i=>i.k==='d',(a,b)=>comparable(a.v[0],b.v[0]));if(g){tasks.push({type:'order',items:g});continue;}}
+    if(turn%3===0){g=takeGroup(()=>true,uniq);if(g){tasks.push({type:'match',items:g});continue;}}
+    const i=pool.shift();
+    tasks.push({type:mode==='boss'&&turn%2===0?'tf':'mcq',items:[i]});
+  }
+  return tasks;
+}
+function start(items,mode){
+  if(G)clearInterval(G.timer);
+  G={mode,timed:DB.set.timed,queue:plan(items,mode),total:items.length,done:new Set(),missed:new Map(),score:0,combo:0,best:0,gain:0,hp:3,right:0,tries:0,began:Date.now(),paused:0,left:0,limit:0};
+  go('game');if(document.activeElement)document.activeElement.blur();
+  G.timer=setInterval(tick,100);
+  next();
+}
+function tick(){
+  if(!G)return;
+  if(document.hidden||modalOpen()){G.paused+=100;return;}
+  if(!G.timed||G.over)return;
+  G.left=Math.max(0,G.left-.1);hud();
+  if(!G.left)timeUp();
+}
+function hud(){
+  $('#hScore').textContent='⭐ '+G.score;
+  $('#hCombo').textContent='🔥 '+G.combo+' ×'+mult();$('#hCombo').classList.toggle('glow',G.combo>=3);
+  $('#hGain').textContent='📈 +'+G.gain;
+  $('#hLife').textContent='❤️ '+G.hp;$('#hTime').textContent='⏱ '+Math.ceil(G.left);
+  $('#hLife').hidden=$('#hTime').hidden=!G.timed;
+  $('#progLabel').textContent='التقدم: '+G.done.size+' / '+G.total+(G.mode==='boss'?' • 🐉 صحة الزعيم '+Math.round(100-G.done.size/G.total*100)+'%':'');
+  $('#prog').style.width=G.done.size/G.total*100+'%';
+}
+const mult=()=>Math.min(3,1+Math.floor(G.combo/3)*.5);
+
+/* Spaced repetition. result: 'ok' | 'hard' | 'no' */
+function record(item,result){
+  const now=Date.now(), c=DB.cards[item.id]||{box:0,due:0}, before=c.box;
+  G.tries++;
+  if(result==='ok'){
+    G.right++;G.combo++;G.best=Math.max(G.best,G.combo);
+    const pts=Math.round((100+(G.timed&&G.limit?G.left/G.limit*50:0))*mult());
+    G.score+=pts;DB.xp+=pts;G.done.add(item.id);
+    if(G.missed.has(item.id)){c.box=1;c.due=now+864e5;}                       // recovered: review tomorrow
+    else if(c.due<=now){c.box=Math.min((c.box||1)+1,5);c.due=now+INTERVALS[c.box]*864e5;} // no cramming
+    sGood();
+  }else{
+    G.combo=0;G.missed.set(item.id,item);
+    c.box=result==='hard'?Math.max(1,c.box-1):1;c.due=now;
+    if(result==='no'){if(G.timed)G.hp--;sBad();}
+  }
+  if(result==='ok'&&c.box>before)G.gain++;
+  DB.cards[item.id]=c;
+  if(DB.streak.last!==dayKey()){DB.streak={count:dayStreak()+1,last:dayKey()};}
+  DB.bestCombo=Math.max(DB.bestCombo,G.best);
+  save();hud();
+}
+function requeue(item){G.queue.splice(Math.min(2,G.queue.length),0,{type:G.mode==='flash'?'card':'mcq',items:[item],retry:true});}
+const info=i=>'<b>'+esc(prompt_(i))+'</b><div>✔ '+esc(answer_(i))+'</div><div class="muted">'+esc(i.lessonTitle)+(i.k==='d'?' • سنة '+esc(i.v[0].slice(0,4)):'')+'</div>';
+function banner(wrong,html,cont){
+  const b=$('#banner');b.className=wrong?'wrong':'';
+  b.innerHTML=html+(cont?'<button class="primary" id="cont" data-act="next" style="margin-top:8px">متابعة (Enter)</button>':'');
+  if(cont)b.scrollIntoView({block:'nearest'});
+}
+function miss(item,title,cont){record(item,'no');requeue(item);banner(true,'<div>'+title+'</div>'+info(item)+'<div class="muted">سيعود قريبا.</div>',cont);}
+
+function next(){
+  if(!G)return;
+  banner(false,'');
+  if(G.timed&&G.hp<=0)return finish(false);
+  if(!G.queue.length)return finish(true);
+  const t=G.task=G.queue.shift();G.over=false;G.flipped=false;G.sel=null;
+  G.limit=G.left=t.items.length>1?45:25;
+  render[t.type](t);hud();
+}
+/* Distractors: same kind, preferring the same lesson, then unit, then subject */
+function others(item,key,n){
+  const score=i=>(i.lesson===item.lesson?0:i.unit===item.unit?1:i.subject===item.subject?2:3)+Math.random()*1.5;
+  const seen=new Set([key(item)]), out=[];
+  ITEMS.filter(i=>i.k===item.k).map(i=>[score(i),i]).sort((a,b)=>a[0]-b[0]).forEach(([,i])=>{if(out.length<n&&!seen.has(key(i))){seen.add(key(i));out.push(i);}});
+  return out;
+}
+const card=(tag,body)=>'<div class="qcard"><span class="badge">'+tag+'</span><div style="margin-top:8px">'+body+'</div></div>';
+const buttons=(list,cls)=>'<div class="options '+(cls||'')+'">'+list.map((t,n)=>'<button class="opt" data-choice="'+n+'"><span class="key">'+(n+1)+'</span><span>'+esc(t)+'</span></button>').join('')+'</div>';
+function makeQuestion(i){
+  const v=i.v, flip=Math.random()<.4;
+  if(i.k==='d'){
+    if(flip&&ITEMS.filter(x=>x.k==='d'&&x.v[0]===v[0]).length===1)return {tag:'أي حدث؟',q:'<span class="date">'+esc(fdate(v[0]))+'</span>',a:v[1],key:x=>x.v[1]};
+    return {tag:'متى؟',q:esc(v[1]),a:fdate(v[0]),key:x=>fdate(x.v[0])};
+  }
+  if(i.k==='f'){
+    if(flip&&v[3])return {tag:'اربط الشخصية بتاريخها',q:'<b>'+esc(v[0])+'</b><div>'+esc(v[2])+'</div>',a:fdate(v[3]),key:x=>fdate(x.v[3]||x.v[0]),need:x=>!!x.v[3]};
+    return {tag:'من أنا؟',q:esc(v[2]),hint:v[1],a:v[0],key:x=>x.v[0]};
+  }
+  return {tag:'ما المصطلح أو الجواب؟',q:esc(v[1]),a:v[0],key:x=>x.v[0]};
+}
+/* Reverse the concept direction for custom question/answer pairs that end with "؟" */
+function question(i){return i.k==='c'&&/[؟?]\s*$/.test(i.v[0])?{tag:'سؤال',q:esc(i.v[0]),a:i.v[1],key:x=>x.v[1]}:makeQuestion(i);}
+
+const render={
+  mcq(t){
+    const item=t.items[0], q=question(item);
+    let wrong=others(item,q.key,q.need?99:3).filter(q.need||(()=>true)).slice(0,3).map(q.key);
+    G.choices=shuffle(wrong.concat(q.a));G.correct=G.choices.indexOf(q.a);
+    $('#arena').innerHTML=card(q.tag,q.q+(q.hint?'<div><button id="hintBtn" data-hint="'+esc(q.hint)+'">💡 تلميح</button></div>':''))+buttons(G.choices);
+    $('#hints').textContent='1-4: اختر • Enter: متابعة • Esc: خروج';
+  },
+  tf(t){
+    const item=t.items[0], swap=others(item,answer_,1)[0], truth=!swap||Math.random()<.5;
+    G.choices=['صح','خطأ'];G.correct=truth?0:1;
+    $('#arena').innerHTML=card('صح أم خطأ؟','<b>'+esc(prompt_(item))+'</b><div>⬅ '+esc(answer_(truth?item:swap))+'</div>')+buttons(G.choices);
+    $('#hints').textContent='1: صح • 2: خطأ • Enter: متابعة';
+  },
+  card(t){
+    const i=t.items[0];
+    const ask={d:'ما تاريخ هذا الحدث؟',f:'ما منصبه وما أبرز أعماله؟',c:'عرف المصطلح أو أجب'}[i.k];
+    $('#arena').innerHTML=card(ask+' • صندوق '+(boxOf(i)||'جديد'),'<b>'+esc(prompt_(i))+'</b>')+
+      '<input type="text" id="recall" placeholder="اكتب ما تتذكره (اختياري) ثم اقلب" style="margin-top:10px"><button class="primary big" data-act="flip">اقلب البطاقة</button>';
+    $('#hints').textContent='Enter / Space: قلب • 1: نسيت • 2: صعب • 3: أتقنته';
+  },
+  match(t){
+    G.right_=shuffle(t.items);G.open=new Set(t.items.map(i=>i.id));
+    const col=(list,attr,fn)=>'<div>'+list.map((i,n)=>'<button class="opt" data-'+attr+'="'+n+'"><span class="key">'+(n+1)+'</span><span>'+esc(fn(i))+'</span></button>').join('')+'</div>';
+    $('#arena').innerHTML=card('طابق','اختر من العمود الأيمن ثم ما يقابله')+'<div class="cols">'+col(t.items,'left',prompt_)+col(G.right_,'right',answer_)+'</div>';
+    $('#hints').textContent='رقم من العمود الأيمن ثم رقم من الأيسر';
+  },
+  order(t){
+    G.sorted=t.items.slice().sort((a,b)=>a.v[0].localeCompare(b.v[0]));G.step=0;
+    $('#arena').innerHTML=card('الترتيب الزمني','اضغط الأحداث من الأقدم إلى الأحدث')+buttons(t.items.map(i=>i.v[1]));
+    $('#hints').textContent='1-4: اختر الحدث التالي';
+  }
+};
+function choose(n){
+  const t=G.task;
+  if(G.over||(t.type!=='mcq'&&t.type!=='tf'&&t.type!=='order'))return;
+  const btn=$('[data-choice="'+n+'"]');
+  if(!btn||btn.disabled)return;
+  if(t.type==='order')return orderStep(n,btn);
+  G.over=true;
+  const ok=n===G.correct, item=t.items[0];
+  $$('[data-choice]').forEach((b,k)=>{b.disabled=true;if(k===G.correct)b.classList.add('ok');});
+  if(ok){record(item,'ok');banner(false,'<b>✅ أحسنت!</b>'+info(item),true);}
+  else{btn.classList.add('bad','shake');miss(item,'❌ ليس صحيحا',true);}
+}
+function orderStep(n,btn){
+  const want=G.sorted[G.step], picked=G.task.items[n], ok=picked.v[0]===want.v[0];
+  const real=ok?btn:$('[data-choice="'+G.task.items.indexOf(want)+'"]');
+  const done=ok?picked:want;
+  G.step++;real.disabled=true;real.classList.add('ok');
+  real.querySelector('.key').textContent='#'+G.step;
+  real.lastElementChild.textContent=done.v[1]+' ('+fdate(done.v[0])+')';
+  if(ok){record(done,'ok');banner(false,'',false);}
+  else{btn.classList.add('shake');miss(want,'❌ الأقدم المتبقي هو:',false);}
+  endGroup(G.step===G.sorted.length);
+}
+function matchPick(side,n){
+  if(G.over||G.task.type!=='match')return;
+  const btn=$('[data-'+side+'="'+n+'"]');
+  if(!btn||btn.disabled)return;
+  if(side==='left'){G.sel=n;$$('[data-left]').forEach(b=>b.classList.toggle('sel',b===btn));return;}
+  if(G.sel===null)return;
+  const item=G.task.items[G.sel], left=$('[data-left="'+G.sel+'"]'), good=$('[data-right="'+G.right_.indexOf(item)+'"]'), ok=btn===good;
+  G.sel=null;G.open.delete(item.id);left.classList.remove('sel');left.disabled=good.disabled=true;good.classList.add('ok');
+  if(ok){left.classList.add('ok');record(item,'ok');banner(false,'',false);}
+  else{btn.classList.add('shake');left.classList.add('bad');miss(item,'❌ المقابل الصحيح:',false);}
+  endGroup(!G.open.size);
+}
+/* Close a match / order round when it is complete or no hearts remain */
+function endGroup(complete){
+  if(!complete&&!(G.timed&&G.hp<=0))return;
+  G.over=true;
+  const b=$('#banner');
+  banner(b.className==='wrong',b.innerHTML||'<b>✅ جولة مكتملة!</b>',true);
+}
+function flip(){
+  if(G.over||G.task.type!=='card')return;
+  G.over=true;G.flipped=true;
+  const i=G.task.items[0], typed=$('#recall').value.trim();
+  $('#recall').blur();
+  $('#arena').innerHTML='<div class="qcard flipin">'+info(i)+(typed?'<div class="muted">جوابك: '+esc(typed)+'</div>':'')+'</div>'+
+    '<div class="options three"><button class="bad" data-rate="no">1 • نسيت / أعد قريبا</button><button data-rate="hard">2 • صعب</button><button class="ok" data-rate="ok">3 • أتقنته</button></div>';
+}
+function rate(r){
+  if(!G.flipped)return;
+  G.flipped=false;
+  const i=G.task.items[0];
+  record(i,r);
+  if(r!=='ok')requeue(i);
+  next();
+}
+function timeUp(){
+  const t=G.task;
+  if(t.type==='card'){flip();banner(true,'⏰ انتهى وقت التذكر، قيم نفسك.',false);return;}
+  G.over=true;
+  const rest=t.type==='order'?G.sorted.slice(G.step):t.type==='match'?t.items.filter(i=>G.open.has(i.id)):t.items;
+  const hp=G.hp;
+  rest.forEach(i=>{record(i,'no');requeue(i);});
+  G.hp=hp-1;hud();   // one heart per timeout
+  $$('#arena button').forEach(b=>b.disabled=true);
+  banner(true,'<div>⏰ انتهى الوقت!</div>'+rest.map(info).join(''),true);
+}
+function finish(won){
+  const g=G;clearInterval(g.timer);G=null;
+  const secs=Math.max(0,Math.round((Date.now()-g.began-g.paused)/1000)), acc=g.tries?Math.round(g.right/g.tries*100):0;
+  if(g.tries)DB.sessions++;
+  if(won&&g.mode==='boss')DB.bossWins++;
+  if(won&&!g.missed.size&&g.total>=5)DB.clean++;
+  const stats={sessions:DB.sessions,bestCombo:DB.bestCombo,mastered:masteredCount(ITEMS),days:dayStreak(),bossWins:DB.bossWins,clean:DB.clean};
+  const unlocked=Object.keys(BADGES).filter(k=>!DB.badges.includes(k)&&BADGES[k][1](stats));
+  DB.badges.push(...unlocked);save();
+  go('summary');
+  $('#sTitle').textContent=won?'🎉 انتهت الجلسة بنجاح':'💔 نفدت القلوب';
+  $('#sStats').innerHTML=[['الدقة',acc+'%'],['الوقت',Math.floor(secs/60)+':'+String(secs%60).padStart(2,'0')],['النقاط',g.score],['أطول سلسلة',g.best],['ترقيات الإتقان',g.gain],['المنجز',g.done.size+' / '+g.total]]
+    .concat(unlocked.map(k=>['وسام جديد',BADGES[k][0]])).map(([k,v])=>'<div class="stat"><span class="muted">'+k+'</span><b dir="auto">'+v+'</b></div>').join('');
+  const missed=[...g.missed.values()];
+  $('#sMissed').innerHTML=missed.map(i=>'<div class="entry"><span>'+info(i)+'</span></div>').join('')||'<p class="muted">لا أخطاء في هذه الجلسة.</p>';
+  $('#drill').hidden=!missed.length;
+  $('#drill').onclick=()=>start(missed,g.mode);
+  if(won){confetti();sWin();}
+}
+function quit(){closeModals();if(G)clearInterval(G.timer);G=null;go('home');}
+
+/* ---------- Content manager ---------- */
+let editing=null;
+const LABELS={d:['التاريخ (1954-11-01 أو 1954-11 أو 1954)','الحدث'],f:['اسم الشخصية','المنصب أو الدور','أبرز أعمالها','تاريخ مرتبط (اختياري)'],c:['المصطلح أو السؤال','التعريف أو الجواب']};
+function paintFields(){
+  const l=LABELS[$('#mKind').value];
+  [1,2,3,4].forEach(n=>{$('#l'+n).textContent=l[n-1]||'';if(n>2)$('#w'+n).hidden=!l[n-1];});
+}
+function fillForm(item){
+  editing=item||null;
+  $('#mTitle').textContent=item?'تعديل عنصر':'إضافة عنصر';
+  $('#mKind').value=item?item.k:'d';$('#mKind').disabled=$('#mLesson').disabled=!!item;
+  $('#mLesson').innerHTML=opts(LESSONS.map(l=>[l.id,l.title]),item?item.lesson:(DB.set.scope!=='all'?DB.set.scope:''));
+  [1,2,3,4].forEach(n=>$('#v'+n).value=item?item.v[n-1]||'':'');
+  $('#restore').hidden=!(item&&item.edited);
+  $('#mMsg').textContent='';paintFields();
+}
+function renderManager(){
+  $('#nUnit').innerHTML=opts(CURRICULUM_DATA.flatMap(c=>c.units.map(u=>[u.id,c.title+': '+u.title])),'');
+  $('#mList').innerHTML=DB.custom.map(c=>'<div class="entry"><span>'+esc(c.v[0]+' : '+c.v[1])+'</span><span class="row"><button data-edit="'+c.id+'">✏️</button><button data-del="'+c.id+'">حذف</button></span></div>').join('')||'<p class="muted">لا توجد إضافات بعد.</p>';
+}
+function openManager(item){renderManager();fillForm(item);$('#manager').classList.add('show');$('#v1').focus();}
+function refresh(){buildModel();save();renderManager();if(view==='home')renderHome();if(view==='explore')renderExplore();}
+function saveItem(){
+  const k=$('#mKind').value, n=LABELS[k].length;
+  const v=[1,2,3,4].slice(0,n).map(x=>$('#v'+x).value.replace(/[|\n]/g,' ').trim());
+  const msg=t=>$('#mMsg').textContent=t;
+  if(!v[0]||!v[1]||(k==='f'&&!v[2]))return msg('املأ الحقول المطلوبة.');
+  if(k==='d'&&!DATE_RE.test(v[0]))return msg('صيغة التاريخ غير صحيحة. مثال: 1954-11-01');
+  if(k==='f'&&v[3]&&!DATE_RE.test(v[3]))return msg('صيغة التاريخ المرتبط غير صحيحة.');
+  if(!$('#mLesson').value)return msg('اختر درسا.');
+  if(editing){
+    if(editing.custom)DB.custom.find(c=>c.id===editing.id).v=v;else DB.edits[editing.id]=v;
+  }else DB.custom.push({id:'u'+Date.now().toString(36)+Math.random().toString(36).slice(2,6),k,lesson:$('#mLesson').value,v});
+  refresh();fillForm(null);msg(storageOk?'✅ تم الحفظ.':'تعذر الحفظ في المتصفح.');
+}
+function addLesson(){
+  const title=$('#nTitle').value.trim();if(!title)return;
+  DB.lessons.push({id:'L'+Date.now().toString(36),unit:$('#nUnit').value,title});
+  $('#nTitle').value='';refresh();fillForm(null);$('#mMsg').textContent='✅ أضيف الدرس، اختره من القائمة وأضف عناصره.';
+}
+function exportData(){
+  const text=JSON.stringify({app:'bac-histgeo',data:DB},null,1);
+  $('#json').value=text;
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([text],{type:'application/json'}));a.download='histgeo-backup.json';a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+}
+function importData(text){
+  try{
+    const o=JSON.parse(text), d=o.data;
+    const str=x=>typeof x==='string', id=x=>str(x)&&/^\w+$/.test(x);
+    if(o.app!=='bac-histgeo'||!d||!Array.isArray(d.custom)||!Array.isArray(d.lessons)||
+       !d.custom.every(c=>id(c.id)&&KINDS[c.k]&&str(c.lesson)&&Array.isArray(c.v)&&c.v.every(str)&&c.v.length>1&&(c.k!=='d'||DATE_RE.test(c.v[0])))||
+       !d.lessons.every(l=>id(l.id)&&str(l.unit)&&str(l.title))||
+       !Object.values(d.edits||{}).every(v=>Array.isArray(v)&&v.every(str)))throw new Error('bad');
+    // lessons added by users hold no inline lines; numbers are coerced to stay safe in the UI
+    d.lessons=d.lessons.map(l=>({id:l.id,unit:l.unit,title:l.title}));
+    ['xp','sessions','bestCombo','bossWins','clean'].forEach(k=>d[k]=+d[k]||0);
+    d.cards=Object.fromEntries(Object.entries(d.cards||{}).map(([k,c])=>[k,{box:Math.min(5,Math.max(0,Math.floor(+c.box)||0)),due:+c.due||0}]));
+    d.badges=(Array.isArray(d.badges)?d.badges:[]).filter(b=>BADGES[b]);
+    d.streak={count:+(d.streak||{}).count||0,last:String((d.streak||{}).last||'')};
+    DB=merge(d);refresh();fillForm(null);$('#mMsg').textContent='✅ تم الاستيراد.';
+  }catch(e){$('#mMsg').textContent='❌ الملف غير صالح.';}
+  $('#manager .box').scrollTop=0;
+}
+
+/* ---------- Events ---------- */
+const actions={
+  start:startFromHome, manage:()=>openManager(null), mute:()=>{DB.set.mute=!DB.set.mute;save();paintMute();},
+  exit:()=>$('#confirm').classList.add('show'), close:closeModals, quit, next, flip,
+  saveItem, newItem:()=>fillForm(null), addLesson, export:exportData, importText:()=>importData($('#json').value),
+  restore:()=>{if(editing){delete DB.edits[editing.id];refresh();fillForm(null);$('#mMsg').textContent='تمت استعادة الأصل.';}}
+};
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  const d=b.dataset;
+  if(d.act)actions[d.act]();
+  else if(d.go)go(d.go);
+  else if(d.subject){DB.set.subject=d.subject;DB.set.scope='all';save();renderHome();}
+  else if(d.mode){DB.set.mode=d.mode;save();renderHome();}
+  else if(d.tab){exSubject=d.tab;renderExplore();}
+  else if(d.play){Object.assign(DB.set,{scope:d.play,subject:ITEMS.find(i=>i.lesson===d.play)?.subject||'all',focus:'mix',mode:'boss'});save();startFromHome();if(view!=='game'){go('home');$('#homeMsg').textContent='لا توجد عناصر في هذا الدرس بعد.';}}
+  else if(d.edit)openManager(ITEMS.find(i=>i.id===d.edit));
+  else if(d.del){DB.custom=DB.custom.filter(c=>c.id!==d.del);delete DB.cards[d.del];refresh();fillForm(null);}
+  else if(d.hint!==undefined)b.outerHTML='<div class="muted">'+esc(d.hint)+'</div>';
+  else if(d.choice!==undefined)choose(+d.choice);
+  else if(d.left!==undefined)matchPick('left',+d.left);
+  else if(d.right!==undefined)matchPick('right',+d.right);
+  else if(d.rate)rate(d.rate);
+});
+['scope','focus','size'].forEach(k=>$('#'+k).onchange=e=>{DB.set[k]=e.target.value;save();});
+['timed','extra'].forEach(k=>$('#'+k).onchange=e=>{DB.set[k]=e.target.checked;save();renderHome();});
+$('#mKind').onchange=paintFields;
+$('#file').onchange=e=>{const f=e.target.files[0];if(f)f.text().then(importData);e.target.value='';};
+
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'){if(modalOpen())closeModals();else if(view==='game')actions.exit();return;}
+  if(view!=='game'||!G||modalOpen()||e.ctrlKey||e.altKey||e.metaKey||e.repeat)return;
+  const typing=e.target.id==='recall';
+  if(e.key==='Enter'||(e.key===' '&&!typing)){
+    if(e.target.tagName==='BUTTON'&&!e.target.disabled)return;
+    e.preventDefault();
+    if($('#cont'))next();else flip();
+    return;
+  }
+  if(typing)return;
+  const m=/^(?:Digit|Numpad)([1-9])$/.exec(e.code), n=(m?+m[1]:+e.key)-1;   // works on Arabic and AZERTY layouts
+  if(!(n>=0))return;
+  const type=G.task.type;
+  if(type==='card'){if(n<3)rate(['no','hard','ok'][n]);}
+  else if(type==='match')matchPick(G.sel===null?'left':'right',n);
+  else choose(n);
+});
+
+/* ---------- Boot ---------- */
+buildModel();renderHome();
+const offlineEl=$('#offlineState');
+if(location.protocol==='file:'||!('serviceWorker' in navigator)){offlineEl.textContent='ملف محلي';}
+else{
+  if(DB.offline)offlineEl.textContent='✅ جاهز دون إنترنت';
+  addEventListener('load',()=>{
+    navigator.serviceWorker.register('./sw.js').catch(()=>{offlineEl.textContent='⚠️ تعذر تجهيز العمل دون إنترنت';});
+    navigator.serviceWorker.ready.then(()=>{DB.offline=true;save();offlineEl.textContent='✅ جاهز دون إنترنت';});
+  });
+}
+</script>
+</body>
+</html>
